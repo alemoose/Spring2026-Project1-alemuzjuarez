@@ -1,0 +1,59 @@
+﻿#Title {
+    color: white;
+    text-align: center;
+}
+
+#InfoCard {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+#InfoText {
+    color: white;
+    text-align: left;
+}
+
+#CoverArt {
+    border-radius: 100%;
+    height: 200px;
+    width: 200px;
+    display: block;
+    margin-right: 20px;
+    margin-bottom: 20px;
+}
+
+#Rating {
+    color: white;
+}
+
+#Trailer {
+    height: 200px;
+    width: 400px;
+    display: block;
+    margin: 0 auto;
+}
+
+#Link {
+    color: white;
+    display: block;
+}
+
+#Summary {
+    color: white;
+    max-width: 350px;
+}
+
+#ActorsCard {
+    color: white;
+    text-align: center;
+}
+
+#Actors {
+    text-align: left;
+    list-style-position: inside;
+    padding-left: 0;
+    width: fit-content;
+    margin: 0 auto;
+}
